@@ -1,0 +1,61 @@
+/* main.py scales these dimensions to the negotiated view. */
+* { font-family: Inter, sans-serif; color: #f7faff; }
+window { background: #091420; }
+#home {
+    background-image: url("art/landscape.svg");
+    background-size: cover;
+    background-position: center;
+}
+#page { padding: 56px 78px 46px; }
+#brand { font-size: 34px; font-weight: 700; letter-spacing: -1px; }
+#clock { font-size: 154px; font-weight: 600; letter-spacing: -8px; }
+#date { font-size: 37px; font-weight: 500; color: #dce7f6; }
+#safety { font-size: 25px; font-weight: 500; color: #aebdce; }
+#network { font-size: 24px; font-weight: 500; color: #e3ebf7; }
+#notice { font-size: 25px; color: #ffe2a0; font-weight: 600; }
+button {
+    min-height: 0;
+    min-width: 0;
+    border: 1px solid rgba(202,224,255,.16);
+    border-radius: 24px;
+    background: #172738;
+    box-shadow: none;
+    -gtk-icon-shadow: none;
+    text-shadow: none;
+    outline: none;
+    font-weight: 600;
+    font-size: 28px;
+    padding: 12px 30px;
+}
+button:active { background: #376b88; }
+button:focus { border-color: #93d3ff; }
+.tile {
+    border-radius: 38px;
+    padding: 40px 46px;
+    background-image: linear-gradient(110deg, #23384b, #152335);
+}
+#tile-youtube { background-image: linear-gradient(110deg, #382431, #1b2030); }
+#tile-share { background-image: linear-gradient(110deg, #1c334f, #152439); }
+.tile:active, #tile-youtube:active, #tile-share:active {
+    background-image: linear-gradient(110deg, #385170, #263e56);
+    border-color: #b7e5ff;
+}
+.tile-name { font-size: 46px; font-weight: 600; letter-spacing: -1px; }
+.monogram { color: #85eed0; font-size: 65px; }
+#guide { padding: 42px 58px; border: 1px solid #344458; border-radius: 38px; background: rgba(10,23,38,.96); }
+#heading { font-size: 52px; font-weight: 700; letter-spacing: -2px; }
+#status { font-size: 28px; color: #79e5c1; font-weight: 600; }
+.step { font-size: 31px; font-weight: 500; color: #ebf3ff; }
+#number { font-size: 24px; font-weight: 700; color: #a7d8ff; border-radius: 28px; background: #203952; }
+#controls { background: #08121d; padding: 8px 16px; }
+#controls button { background: #101e2d; border: none; border-radius: 16px; min-height: 48px; }
+#controls button:active { background: #30506c; }
+#controls #home-key { background: #ccf7eb; }
+#home-key label { color: #0d352e; }
+#handle { background: transparent; }
+#handle button { background: rgba(8,18,29,.9); padding: 6px 34px; border-radius: 20px 20px 0 0; font-size: 22px; }
+#handle button:active { background: #30506c; }
+#keys { background: #122234; padding: 12px; }
+#keys button { font-size: 33px; padding: 6px; border-radius: 14px; min-height: 55px; background: #2b4057; }
+#keys button:active { background: #4982ad; }
+#keys .action { background: #164b61; font-size: 25px; }

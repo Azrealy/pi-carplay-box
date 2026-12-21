@@ -1,0 +1,3 @@
+# DHCP timeouts must not remove the address from this private USB-C link.
+# Match only the Pi 4 dual-role controller, leaving USB-A networking alone.
+ACTION=="add", SUBSYSTEM=="net", KERNELS=="fe980000.usb", ENV{NM_UNMANAGED}="1"

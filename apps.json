@@ -1,0 +1,9 @@
+[
+  {
+    "id": "youtube",
+    "name": "YouTube",
+    "url": "https://m.youtube.com/",
+    "layout": "tablet",
+    "video": "h264"
+  }
+]

@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<labwc_config>
+  <core><gap>0</gap></core>
+  <windowRules>
+    <windowRule identifier="pibox-browser" serverDecoration="no">
+      <action name="Maximize"/>
+    </windowRule>
+    <windowRule identifier="uxplay" serverDecoration="no">
+      <action name="Maximize"/>
+    </windowRule>
+  </windowRules>
+</labwc_config>

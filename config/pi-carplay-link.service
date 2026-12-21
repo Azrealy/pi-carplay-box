@@ -1,0 +1,22 @@
+[Unit]
+Description=Pi Box wired CarPlay session on the Pi 4 USB-C port
+After=sys-kernel-config.mount systemd-modules-load.service pi-carplay-ui.service
+Wants=sys-kernel-config.mount pi-carplay-ui.service
+StartLimitIntervalSec=0
+
+[Service]
+# The controller rebind, USB interfaces and virtual touchscreen need device access.
+StateDirectory=pi-carplay
+StateDirectoryMode=0700
+ExecStart=/opt/pi-carplay/link/run.sh
+UMask=0077
+ProtectHome=yes
+PrivateTmp=yes
+NoNewPrivileges=yes
+Restart=always
+# Each normal unplug ends a run. Keep the next plug-in equally quick.
+RestartSec=3
+TimeoutStopSec=12
+
+[Install]
+WantedBy=multi-user.target
